@@ -116,3 +116,17 @@ Local URL: http://localhost:8501
 ```
 
 This will automatically open the Streamlit app in your browser.
+
+# OUTPUT
+## UI SCREENSHOT
+<img width="1023" height="424" alt="image" src="https://github.com/user-attachments/assets/24642758-b702-4ab9-8826-5e942a5d58f5" />
+
+## DETECTION
+<img width="1008" height="445" alt="image" src="https://github.com/user-attachments/assets/8e1e85e5-46bb-47d7-aa60-02b72e200036" />
+<img width="1029" height="303" alt="image" src="https://github.com/user-attachments/assets/ccf4d3e1-8b96-4ecc-964f-379755dcd66c" />
+
+## RESULT
+The YOLO Image Search System successfully performs object detection, metadata generation, and image retrieval using YOLOv11.
+
+
+
